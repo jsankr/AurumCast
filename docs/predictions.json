@@ -175,7 +175,9 @@
   "basis": 1.002603989147773,
   "duty": 15,
   "prem": 0,
-  "actual": null
+  "actual": 12585.23,
+  "errorPct": -0.31,
+  "inBand68": true
  },
  {
   "kind": "close",
@@ -201,6 +203,19 @@
   "lo68": 12254.18,
   "hi68": 12713.16,
   "basis": 0.9999534268266957,
+  "duty": 15,
+  "prem": 0,
+  "actual": null
+ },
+ {
+  "kind": "open",
+  "targetMs": 1796095800000,
+  "targetIST": "2026-12-01 09:00",
+  "madeIST": "2026-11-30 17:03",
+  "mid": 12639.8,
+  "lo68": 12441.59,
+  "hi68": 12841.16,
+  "basis": 1.0097600228809778,
   "duty": 15,
   "prem": 0,
   "actual": null
