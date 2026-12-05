@@ -36,3 +36,4 @@ jobs:
           name: aurumcast-v3-browser-screenshots
           path: browser-artifacts/
           if-no-files-found: ignore
+          retention-days: 3
