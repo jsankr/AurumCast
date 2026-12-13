@@ -51,17 +51,17 @@ AurumCast tracks the international (COMEX) gold price hour by hour and converts 
 ![AurumCast dashboard overview](docs/img/overview.jpg)
 
 <!-- RATES:START -->
-**Latest: 2026-12-12 22:23 IST** · spot $3731.42/oz · USD/INR 92.51 · duty 15% · [full report](reports/2026-12-12.md)
+**Latest: 2026-12-13 21:28 IST** · spot $3731.42/oz · USD/INR 92.46 · duty 15% · [full report](reports/2026-12-13.md)
 
 | Grade | Today ₹/g | ₹/10 g | + 3% GST ₹/g | MCX open 12-14 09:00 IST · ₹/g (68%) | Session close 12-14 23:55 IST · ₹/g (68%) |
 |---|---:|---:|---:|---:|---:|
-| 24K · 99.99% (999.9) | **₹12,761.69** | ₹1,27,617 | ₹13,144.54 | ₹12,760 (₹12,668–₹12,853) | ₹12,755 (₹12,564–₹12,949) |
-| 24K · 99.9% (999) | **₹12,750.21** | ₹1,27,502 | ₹13,132.71 | ₹12,749 (₹12,656–₹12,842) | ₹12,743 (₹12,552–₹12,938) |
-| MCX Gold · 99.5% (995) | **₹12,699.15** | ₹1,26,992 | — | ₹12,698 (₹12,606–₹12,790) | ₹12,692 (₹12,502–₹12,886) |
-| 22K · 91.6% (916) | **₹11,690.88** | ₹1,16,909 | ₹12,041.61 | ₹11,689 (₹11,605–₹11,775) | ₹11,685 (₹11,509–₹11,863) |
-| International fine (COMEX, no Indian duty) | **₹11,098.23** | ₹1,10,982 | — | ₹11,097 (₹11,017–₹11,178) | ₹11,092 (₹10,926–₹11,261) |
+| 24K · 99.99% (999.9) | **₹12,754.80** | ₹1,27,548 | ₹13,137.44 | ₹12,753 (₹12,661–₹12,846) | ₹12,748 (₹12,557–₹12,941) |
+| 24K · 99.9% (999) | **₹12,743.31** | ₹1,27,433 | ₹13,125.61 | ₹12,742 (₹12,649–₹12,835) | ₹12,736 (₹12,546–₹12,929) |
+| MCX Gold · 99.5% (995) | **₹12,692.29** | ₹1,26,923 | — | ₹12,691 (₹12,599–₹12,783) | ₹12,685 (₹12,496–₹12,877) |
+| 22K · 91.6% (916) | **₹11,684.56** | ₹1,16,846 | ₹12,035.10 | ₹11,683 (₹11,598–₹11,768) | ₹11,678 (₹11,504–₹11,855) |
+| International fine (COMEX, no Indian duty) | **₹11,092.24** | ₹1,10,922 | — | ₹11,091 (₹11,010–₹11,172) | ₹11,086 (₹10,920–₹11,254) |
 
-**22K 1 gram:** ₹11,690.88 MCX-linked · ₹12,041.61 with GST · ₹10,165.98 COMEX (no duty). Prediction success over 1005 session closes: **71.3% inside the 68% range**, 71.0% within ±1%; 59 MCX morning opens: 78.0% inside range.
+**22K 1 gram:** ₹11,684.56 MCX-linked · ₹12,035.10 with GST · ₹10,160.49 COMEX (no duty). Prediction success over 1005 session closes: **71.4% inside the 68% range**, 70.9% within ±1%; 59 MCX morning opens: 78.0% inside range.
 <!-- RATES:END -->
 
 > **Read this first.** The forecast's *ranges* are reliable: about 68% of real outcomes land inside the 68% band. The *point* forecast (the single number) is **not** reliably better than "tomorrow = today". Use AurumCast to size the likely move and to time staggered buying, not to bet on direction. Not investment advice.
