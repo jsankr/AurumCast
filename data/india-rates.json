@@ -1,38 +1,38 @@
 {
   "schema": "aurumcast-india-rates-v1",
-  "updatedAt": "2026-12-28T14:47:32.829Z",
+  "updatedAt": "2026-12-29T13:55:05.007Z",
   "gold": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "grades": {
       "18K": {
-        "value": 9446,
+        "value": 9536,
         "status": "provisional",
-        "date": "2026-12-28",
-        "changePct": -1.0268
+        "date": "2026-12-29",
+        "changePct": 0.9528
       },
       "22K": {
-        "value": 11545,
+        "value": 11655,
         "status": "provisional",
-        "date": "2026-12-28",
-        "changePct": -1.0287
+        "date": "2026-12-29",
+        "changePct": 0.9528
       },
       "24K": {
-        "value": 12595,
+        "value": 12715,
         "status": "provisional",
-        "date": "2026-12-28",
-        "changePct": -1.0294
+        "date": "2026-12-29",
+        "changePct": 0.9528
       }
     },
-    "generatedAt": "2026-12-28T06:30:00Z",
+    "generatedAt": "2026-12-29T12:30:00Z",
     "source": "snapdata.dev (IBJA-attributed provisional republication)",
     "sourceUrl": "https://snapdata.dev/api/v1/gold/in/latest.json",
     "note": "Third-party IBJA-attributed daily snapshot; not a licensed official IBJA real-time API."
   },
   "silver": {
-    "date": "2026-12-28",
-    "perKg999": 160000,
+    "date": "2026-12-29",
+    "perKg999": 165000,
     "status": "provisional",
-    "generatedAt": "2026-12-28T06:30:00Z",
+    "generatedAt": "2026-12-29T12:30:00Z",
     "source": "snapdata.dev (IBJA-attributed provisional republication)",
     "sourceUrl": "https://snapdata.dev/api/v1/silver/in/latest.json"
   },
