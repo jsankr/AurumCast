@@ -1,223 +1,223 @@
 {
-  "generatedAt": "2026-12-29T09:32:57.784Z",
-  "generatedIST": "2026-12-29 15:02",
+  "generatedAt": "2026-12-30T09:19:01.006Z",
+  "generatedIST": "2026-12-30 14:49",
   "inputs": {
-    "spotUsdOz": 3613.820068,
-    "spotUpdated": "2026-12-29T09:32:53.000Z",
-    "paxgUsd": 3592.35,
-    "paxgToSpotBasisPct": 0.6,
-    "usdInr": 93.24,
-    "usdInrDate": "2026-12-29",
-    "usdInrLiveCrossCheck": 93.525357,
+    "spotUsdOz": 3553.149902,
+    "spotUpdated": "2026-12-30T09:18:55.000Z",
+    "paxgUsd": 3537.07,
+    "paxgToSpotBasisPct": 0.45,
+    "usdInr": 93.46,
+    "usdInrDate": "2026-12-30",
+    "usdInrLiveCrossCheck": 93.630979,
     "importDutyPct": 15,
     "mcxCalibrationPct": 0
   },
   "rates": {
-    "fineIntl": 10833.28,
-    "fineLanded": 12458.27,
-    "k24_9999": 12457.02,
-    "k24_999": 12445.81,
-    "mcx995": 12395.98,
-    "k22_916": 11411.77,
-    "mcx995_10g": 123959.77
+    "fineIntl": 10676.54,
+    "fineLanded": 12278.02,
+    "k24_9999": 12276.79,
+    "k24_999": 12265.74,
+    "mcx995": 12216.63,
+    "k22_916": 11246.66,
+    "mcx995_10g": 122166.26
   },
-  "changeVsPrevCloseFine": 0.01,
+  "changeVsPrevCloseFine": 0,
   "predictions": {
     "open": {
       "label": "Next MCX open (09:00 IST)",
-      "targetIST": "2026-12-30 09:00",
-      "targetMs": 1798601400000,
-      "tradingHours": 17,
-      "expectedReturn": -0.0008606626403996746,
-      "sigma": 0.012587584526982757,
+      "targetIST": "2026-12-31 09:00",
+      "targetMs": 1798687800000,
+      "tradingHours": 17.25,
+      "expectedReturn": -0.0010450828165372095,
+      "sigma": 0.012275565782019951,
       "grades": {
         "k24_9999": {
-          "mid": 12446.31,
-          "lo68": 12290.62,
-          "hi68": 12603.97,
-          "lo95": 12142.99,
-          "hi95": 12757.2
+          "mid": 12263.97,
+          "lo68": 12114.34,
+          "hi68": 12415.44,
+          "lo95": 11972.41,
+          "hi95": 12562.62
         },
         "k24_999": {
-          "mid": 12435.1,
-          "lo68": 12279.56,
-          "hi68": 12592.62,
-          "lo95": 12132.06,
-          "hi95": 12745.71
+          "mid": 12252.93,
+          "lo68": 12103.43,
+          "hi68": 12404.26,
+          "lo95": 11961.64,
+          "hi95": 12551.31
         },
         "mcx995": {
-          "mid": 12385.31,
-          "lo68": 12230.39,
-          "hi68": 12542.2,
-          "lo95": 12083.49,
-          "hi95": 12694.68
+          "mid": 12203.87,
+          "lo68": 12054.97,
+          "hi68": 12354.6,
+          "lo95": 11913.74,
+          "hi95": 12501.05
         },
         "k22_916": {
-          "mid": 11401.96,
-          "lo68": 11259.33,
-          "hi68": 11546.39,
-          "lo95": 11124.09,
-          "hi95": 11686.76
+          "mid": 11234.92,
+          "lo68": 11097.84,
+          "hi68": 11373.68,
+          "lo95": 10967.83,
+          "hi95": 11508.51
         },
         "fineIntl": {
-          "mid": 10823.96,
-          "lo68": 10688.56,
-          "hi68": 10961.07,
-          "lo95": 10560.18,
-          "hi95": 11094.32
+          "mid": 10665.38,
+          "lo68": 10535.26,
+          "hi68": 10797.11,
+          "lo95": 10411.84,
+          "hi95": 10925.11
         }
       }
     },
     "close": {
       "label": "Next MCX session close",
-      "targetIST": "2026-12-29 23:55",
-      "targetMs": 1798568700000,
-      "tradingHours": 9,
-      "expectedReturn": -0.000455644927270416,
-      "sigma": 0.00915881304284831,
+      "targetIST": "2026-12-30 23:55",
+      "targetMs": 1798655100000,
+      "tradingHours": 9.25,
+      "expectedReturn": -0.0005604067277083588,
+      "sigma": 0.008989133588968233,
       "grades": {
         "k24_9999": {
-          "mid": 12451.35,
-          "lo68": 12337.83,
-          "hi68": 12565.91,
-          "lo95": 12229.82,
-          "hi95": 12676.88
+          "mid": 12269.91,
+          "lo68": 12160.11,
+          "hi68": 12380.7,
+          "lo95": 12055.62,
+          "hi95": 12488.01
         },
         "k24_999": {
-          "mid": 12440.14,
-          "lo68": 12326.72,
-          "hi68": 12554.6,
-          "lo95": 12218.82,
-          "hi95": 12665.47
+          "mid": 12258.87,
+          "lo68": 12149.16,
+          "hi68": 12369.56,
+          "lo95": 12044.77,
+          "hi95": 12476.77
         },
         "mcx995": {
-          "mid": 12390.33,
-          "lo68": 12277.37,
-          "hi68": 12504.33,
-          "lo95": 12169.89,
-          "hi95": 12614.76
+          "mid": 12209.78,
+          "lo68": 12100.52,
+          "hi68": 12320.03,
+          "lo95": 11996.55,
+          "hi95": 12426.81
         },
         "k22_916": {
-          "mid": 11406.58,
-          "lo68": 11302.58,
-          "hi68": 11511.53,
-          "lo95": 11203.64,
-          "hi95": 11613.19
+          "mid": 11240.36,
+          "lo68": 11139.77,
+          "hi68": 11341.86,
+          "lo95": 11044.06,
+          "hi95": 11440.16
         },
         "fineIntl": {
-          "mid": 10828.34,
-          "lo68": 10729.62,
-          "hi68": 10927.97,
-          "lo95": 10635.69,
-          "hi95": 11024.48
+          "mid": 10670.55,
+          "lo68": 10575.07,
+          "hi68": 10766.91,
+          "lo95": 10484.2,
+          "hi95": 10860.22
         }
       }
     },
     "followingOpen": {
       "label": "Following MCX open",
-      "targetIST": "2026-12-31 09:00",
-      "targetMs": 1798687800000,
-      "tradingHours": 40,
-      "expectedReturn": -0.0017963428991245754,
-      "sigma": 0.019308473252705325,
+      "targetIST": "2027-01-01 09:00",
+      "targetMs": 1798774200000,
+      "tradingHours": 40.25,
+      "expectedReturn": -0.002095956845083364,
+      "sigma": 0.018751236464838738,
       "grades": {
         "k24_9999": {
-          "mid": 12434.67,
-          "lo68": 12196.87,
-          "hi68": 12677.09,
-          "lo95": 11972.87,
-          "hi95": 12914.27
+          "mid": 12251.08,
+          "lo68": 12023.5,
+          "hi68": 12482.97,
+          "lo95": 11809,
+          "hi95": 12709.72
         },
         "k24_999": {
-          "mid": 12423.47,
-          "lo68": 12185.9,
-          "hi68": 12665.68,
-          "lo95": 11962.1,
-          "hi95": 12902.64
+          "mid": 12240.06,
+          "lo68": 12012.68,
+          "hi68": 12471.74,
+          "lo95": 11798.37,
+          "hi95": 12698.28
         },
         "mcx995": {
-          "mid": 12373.73,
-          "lo68": 12137.1,
-          "hi68": 12614.97,
-          "lo95": 11914.2,
-          "hi95": 12850.98
+          "mid": 12191.05,
+          "lo68": 11964.58,
+          "hi68": 12421.8,
+          "lo95": 11751.13,
+          "hi95": 12647.43
         },
         "k22_916": {
-          "mid": 11391.29,
-          "lo68": 11173.45,
-          "hi68": 11613.38,
-          "lo95": 10968.25,
-          "hi95": 11830.65
+          "mid": 11223.12,
+          "lo68": 11014.63,
+          "hi68": 11435.55,
+          "lo95": 10818.13,
+          "hi95": 11643.27
         },
         "fineIntl": {
-          "mid": 10813.83,
-          "lo68": 10607.04,
-          "hi68": 11024.66,
-          "lo95": 10412.24,
-          "hi95": 11230.92
+          "mid": 10654.18,
+          "lo68": 10456.26,
+          "hi68": 10855.85,
+          "lo95": 10269.72,
+          "hi95": 11053.03
         }
       }
     }
   },
   "model": {
-    "backtestSessions": 1016,
-    "ensembleTheilU": 0.9981659007322944,
-    "dieboldMariano": -0.49267733905720107,
-    "directionHit": 0.5556650246305419,
-    "alwaysUpBaseline": 0.5452755905511811,
-    "band68Coverage": 0.7155511811023622,
-    "band95Coverage": 0.9320866141732284,
+    "backtestSessions": 1017,
+    "ensembleTheilU": 0.9981327942382064,
+    "dieboldMariano": -0.501700628806399,
+    "directionHit": 0.5561023622047244,
+    "alwaysUpBaseline": 0.5447394296951819,
+    "band68Coverage": 0.7158308751229105,
+    "band95Coverage": 0.9321533923303835,
     "morningOpen68Coverage": 0.7457627118644068,
     "morningOpenSamples": 59
   },
   "k22_1g": {
-    "mcxLinked": 11411.77,
-    "mcxLinkedWithGst": 11754.13,
-    "comexNoDuty": 9923.28,
+    "mcxLinked": 11246.66,
+    "mcxLinkedWithGst": 11584.06,
+    "comexNoDuty": 9779.71,
     "predictions": {
       "open": {
-        "targetIST": "2026-12-30 09:00",
-        "mid": 11401.96,
-        "lo68": 11259.33,
-        "hi68": 11546.39,
-        "lo95": 11124.09,
-        "hi95": 11686.76
+        "targetIST": "2026-12-31 09:00",
+        "mid": 11234.92,
+        "lo68": 11097.84,
+        "hi68": 11373.68,
+        "lo95": 10967.83,
+        "hi95": 11508.51
       },
       "close": {
-        "targetIST": "2026-12-29 23:55",
-        "mid": 11406.58,
-        "lo68": 11302.58,
-        "hi68": 11511.53,
-        "lo95": 11203.64,
-        "hi95": 11613.19
+        "targetIST": "2026-12-30 23:55",
+        "mid": 11240.36,
+        "lo68": 11139.77,
+        "hi68": 11341.86,
+        "lo95": 11044.06,
+        "hi95": 11440.16
       },
       "followingOpen": {
-        "targetIST": "2026-12-31 09:00",
-        "mid": 11391.29,
-        "lo68": 11173.45,
-        "hi68": 11613.38,
-        "lo95": 10968.25,
-        "hi95": 11830.65
+        "targetIST": "2027-01-01 09:00",
+        "mid": 11223.12,
+        "lo68": 11014.63,
+        "hi68": 11435.55,
+        "lo95": 10818.13,
+        "hi95": 11643.27
       }
     },
     "success": {
       "sessionCloseAll": {
-        "n": 1016,
-        "band68": 0.7155511811023622,
-        "within05": 0.42618110236220474,
-        "within1": 0.7047244094488189,
-        "direction": 0.5556650246305419,
-        "mape": 0.008375401723096523,
-        "maeAbs": 82.84850678594682
+        "n": 1017,
+        "band68": 0.7158308751229105,
+        "within05": 0.4247787610619469,
+        "within1": 0.7050147492625368,
+        "direction": 0.5561023622047244,
+        "mape": 0.008373130905300325,
+        "maeAbs": 82.71640586888168
       },
       "sessionCloseLast90": {
         "n": 90,
         "band68": 0.7444444444444445,
-        "within05": 0.3,
+        "within05": 0.2777777777777778,
         "within1": 0.5888888888888889,
         "direction": 0.5222222222222223,
-        "mape": 0.011242916208620035,
-        "maeAbs": 142.8036266357656
+        "mape": 0.01130830282270956,
+        "maeAbs": 143.32792758121144
       },
       "morningOpenAll": {
         "n": 59,
@@ -225,8 +225,8 @@
         "within05": 0.5254237288135594,
         "within1": 0.7627118644067796,
         "direction": 0.4576271186440678,
-        "mape": 0.007144066862793623,
-        "maeAbs": 85.92285725690638
+        "mape": 0.007070043202050555,
+        "maeAbs": 84.77426527832996
       }
     }
   },
@@ -276,91 +276,91 @@
     {
       "name": "Hourly data fresh (≤ 3 h)",
       "pass": true,
-      "detail": "last close 2026-12-29 14:30 IST",
+      "detail": "last close 2026-12-30 14:30 IST",
       "severity": "error"
     },
     {
       "name": "Daily sessions ≥ 1000",
       "pass": true,
-      "detail": "1653 sessions from 2020-08-28",
+      "detail": "1654 sessions from 2020-08-28",
       "severity": "error"
     },
     {
       "name": "USD/INR history ≥ 1000 fixes",
       "pass": true,
-      "detail": "2677",
+      "detail": "2678",
       "severity": "error"
     },
     {
       "name": "USD/INR fresh (≤ 6 days)",
       "pass": true,
-      "detail": "ECB 2026-12-29",
+      "detail": "ECB 2026-12-30",
       "severity": "error"
     },
     {
       "name": "USD/INR in sane range 60–150",
       "pass": true,
-      "detail": "93.24",
+      "detail": "93.46",
       "severity": "error"
     },
     {
       "name": "Spot fresh (≤ 90 min)",
       "pass": true,
-      "detail": "2026-12-29T09:32:53Z",
+      "detail": "2026-12-30T09:18:55Z",
       "severity": "error"
     },
     {
       "name": "Spot in sane range $500–$20,000",
       "pass": true,
-      "detail": "$3613.820068",
+      "detail": "$3553.149902",
       "severity": "error"
     },
     {
       "name": "Spot vs PAXG within 2%",
       "pass": true,
-      "detail": "XAU $3613.820068 vs PAXG $3592.35 (+0.60%)",
+      "detail": "XAU $3553.149902 vs PAXG $3537.07 (+0.45%)",
       "severity": "error"
     },
     {
       "name": "ECB USD/INR vs live within 1%",
       "pass": true,
-      "detail": "ECB 93.24 vs live 93.525357",
+      "detail": "ECB 93.46 vs live 93.630979",
       "severity": "error"
     },
     {
       "name": "Rate maths: k24_9999",
       "pass": true,
-      "detail": "12457.02 = 12458.27 × 0.9999",
+      "detail": "12276.79 = 12278.02 × 0.9999",
       "severity": "error"
     },
     {
       "name": "Rate maths: k24_999",
       "pass": true,
-      "detail": "12445.81 = 12458.27 × 0.999",
+      "detail": "12265.74 = 12278.02 × 0.999",
       "severity": "error"
     },
     {
       "name": "Rate maths: mcx995",
       "pass": true,
-      "detail": "12395.98 = 12458.27 × 0.995",
+      "detail": "12216.63 = 12278.02 × 0.995",
       "severity": "error"
     },
     {
       "name": "Rate maths: k22_916",
       "pass": true,
-      "detail": "11411.77 = 12458.27 × 0.916",
+      "detail": "11246.66 = 12278.02 × 0.916",
       "severity": "error"
     },
     {
       "name": "Rate maths: international fine",
       "pass": true,
-      "detail": "10833.28",
+      "detail": "10676.54",
       "severity": "error"
     },
     {
       "name": "Rate maths: MCX 10 g = 10 × per gram",
       "pass": true,
-      "detail": "123959.77",
+      "detail": "122166.26",
       "severity": "error"
     },
     {
@@ -378,19 +378,19 @@
     {
       "name": "Daily sigma in 0.1%–8%",
       "pass": true,
-      "detail": "1.46%",
+      "detail": "1.42%",
       "severity": "error"
     },
     {
       "name": "Expected next-close move within ±3σ",
       "pass": true,
-      "detail": "-0.05%",
+      "detail": "-0.06%",
       "severity": "error"
     },
     {
       "name": "Backtest sample ≥ 500 sessions",
       "pass": true,
-      "detail": "1016",
+      "detail": "1017",
       "severity": "error"
     },
     {
@@ -408,7 +408,7 @@
     {
       "name": "22K success stats: ≥ 500 scored session closes",
       "pass": true,
-      "detail": "1016",
+      "detail": "1017",
       "severity": "error"
     },
     {
@@ -420,7 +420,7 @@
     {
       "name": "22K rate = 24K 99.99% × 0.916 / 0.9999",
       "pass": true,
-      "detail": "11411.77",
+      "detail": "11246.66",
       "severity": "error"
     },
     {
@@ -432,7 +432,7 @@
     {
       "name": "24K change vs last publish ≤ 10%",
       "pass": true,
-      "detail": "+0.72% vs 2026-12-28 15:18",
+      "detail": "-1.45% vs 2026-12-29 15:02",
       "severity": "error"
     },
     {
@@ -449,8 +449,8 @@
     "fxCrossCheck": "open.er-api.com"
   },
   "liveTrackRecord": {
-    "n": 49,
-    "inBand68": 0.7142857142857143,
-    "meanAbsErrorPct": 0.8883673469387754
+    "n": 51,
+    "inBand68": 0.6862745098039216,
+    "meanAbsErrorPct": 0.9050980392156862
   }
 }
