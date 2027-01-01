@@ -805,7 +805,9 @@
   "basis": 1.004111750054879,
   "duty": 15,
   "prem": 0,
-  "actual": null
+  "actual": 12345.46,
+  "errorPct": -0.12,
+  "inBand68": true
  },
  {
   "kind": "close",
@@ -816,6 +818,34 @@
   "lo68": 12225.36,
   "hi68": 12446.69,
   "basis": 1.004111750054879,
+  "duty": 15,
+  "prem": 0,
+  "actual": 12379.08,
+  "errorPct": -0.35,
+  "inBand68": true
+ },
+ {
+  "kind": "open",
+  "targetMs": 1799033400000,
+  "targetIST": "2027-01-04 09:00",
+  "madeIST": "2027-01-01 15:15",
+  "mid": 12363.18,
+  "lo68": 12217.56,
+  "hi68": 12510.54,
+  "basis": 1.0058987763766465,
+  "duty": 15,
+  "prem": 0,
+  "actual": null
+ },
+ {
+  "kind": "close",
+  "targetMs": 1798827900000,
+  "targetIST": "2027-01-01 23:55",
+  "madeIST": "2027-01-01 15:15",
+  "mid": 12368,
+  "lo68": 12262.54,
+  "hi68": 12474.37,
+  "basis": 1.0058987763766465,
   "duty": 15,
   "prem": 0,
   "actual": null
